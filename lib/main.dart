@@ -1,7 +1,7 @@
 //Widget: Building blocks of user-interface, responsible for describing how the application looks like
 // runApp function cmg from the above import statement: import 'package:material_ui/material_ui.dart'
 
-import 'package:currency_converter/currency_converter_material_page.dart';
+import 'package:currency_converter/Material%20Design/currency_converter_material_page.dart';
 import 'package:material_ui/material_ui.dart';
 
 void main() {
