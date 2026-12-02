@@ -1,6 +1,6 @@
 # currency_converter
 
-A new Flutter project.
+My first Flutter and Dart application project.
 
 ## Getting Started
 
